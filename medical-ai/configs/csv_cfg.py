@@ -45,25 +45,21 @@ binary_features = [
     "coronary_heart_disease",
     "angina",
     "heart_attack",
-    "cancer",
-    "thyroid_problem",
-    "liver_condition",
     "kidney_disease",
 ]
 categorical_features = [
-    "gender",
     "smoking_status",
-    "alcohol_frequency",
     "diabetes",
 ]
 drop_cols = [
-    "SEQN", "race", "weight_kg", "height_cm", "bmi_category",
-    "employment_status", "education", "marital_status", "sleep_bedtime",
+    "SEQN", "race", "weight_kg", "height_cm", "bmi_category","cancer","liver_condition",
+    "employment_status", "education", "marital_status", "sleep_bedtime","thyroid_problem",
+    "alcohol_frequency",
 ]
 
 #-------------------------
 # train
 #-------------------------
 # test size và random-state
-test_size = 0.2
+test_size = 0.1
 random_state = 42
