@@ -19,11 +19,12 @@ def clear_raw_data(df,is_train=True):
     df["bed_sin"] = np.sin(2 * np.pi * hour / 24)
     df["bed_cos"] = np.cos(2 * np.pi * hour / 24)
 
-    # fill in Nan value as unknown
+    # fill in Nan value as unknown for alcohol
     # df["alcohol_frequency"] = df["alcohol_frequency"].fillna("Unknown")
 
     # convert 0.0 / 0.5 / 1.0  to string for use one-hot
     df["diabetes"] = df["diabetes"].astype(str)
+
 
     # drop columns unnecessary
     df = df.drop(columns=csv_cfg.drop_cols, errors="ignore")

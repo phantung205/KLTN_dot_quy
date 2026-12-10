@@ -16,6 +16,11 @@ path_data_raw_csv = os.path.join(dir_data_raw_csv,"stroke_dataset.csv")
 #-------------------------
 dir_reports_csv = os.path.join(common_base.dir_reports,"csv")
 
+
+# directory parameter optimal
+dir_parameter_optimal = os.path.join(dir_reports_csv,"parameter_optimal")
+
+
 # directory statistic data
 dir_csv_eda = os.path.join(dir_reports_csv,"eda")
 file_name_report = "report_clinical.html"
@@ -54,7 +59,7 @@ categorical_features = [
 drop_cols = [
     "SEQN", "race", "weight_kg", "height_cm", "bmi_category","cancer","liver_condition",
     "employment_status", "education", "marital_status", "sleep_bedtime","thyroid_problem",
-    "alcohol_frequency",
+    "gender","alcohol_frequency",
 ]
 
 #-------------------------
